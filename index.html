@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movimiento Juan XXIII | Parroquia Santuario San Martín de Porres</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            50: '#FFFDF5',
+                            100: '#FEF8DC',
+                            200: '#FDEEB0',
+                            300: '#FCE07A',
+                            400: '#F8CE46',
+                            500: '#E5B31C',
+                            600: '#C48D12',
+                            700: '#9B680F',
+                            800: '#7D5113',
+                            900: '#684315',
+                        },
+                        brand: {
+                            dark: '#1C1308',
+                            espresso: '#2D1E0B',
+                            terracotta: '#9A3412',
+                            crimson: '#B91C1C',
+                            cream: '#FAF7F2'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                        script: ['Caveat', 'cursive']
+                    },
+                    boxShadow: {
+                        'soft': '0 20px 40px -15px rgba(28, 19, 8, 0.08)',
+                        'glow': '0 0 30px rgba(229, 179, 28, 0.25)'
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Modern Glassmorphism & Subtle Textures */
+        .hero-mesh {
+            background-color: #1C1308;
+            background-image: 
+                radial-gradient(at 85% 15%, rgba(229, 179, 28, 0.22) 0px, transparent 50%),
+                radial-gradient(at 10% 85%, rgba(185, 28, 28, 0.16) 0px, transparent 50%),
+                radial-gradient(at 50% 50%, rgba(45, 30, 11, 0.9) 0px, transparent 100%);
+        }
+
+        .card-modern {
+            background: #FFFFFF;
+            border: 1px solid rgba(196, 141, 18, 0.16);
+            transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .card-modern:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 24px 48px -12px rgba(28, 19, 8, 0.12);
+            border-color: rgba(229, 179, 28, 0.5);
+        }
+
+        /* Stepper active states */
+        .step-pill.active {
+            background: linear-gradient(135deg, #E5B31C 0%, #C48D12 100%);
+            color: #1C1308;
+            box-shadow: 0 10px 25px -5px rgba(229, 179, 28, 0.4);
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF7F2;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #C48D12;
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body class="bg-brand-cream text-stone-800 font-sans antialiased selection:bg-gold-500 selection:text-brand-dark">
+
+    <!-- TOP ANNOUNCEMENT BAR -->
+    <div class="bg-brand-dark text-gold-200 text-xs sm:text-sm py-2.5 px-4 border-b border-gold-600/20">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-center sm:justify-between items-center gap-2">
+            <div class="flex items-center gap-2">
+                <span class="inline-flex items-center gap-1.5 bg-gold-500/15 border border-gold-400/30 text-gold-300 font-semibold px-2.5 py-0.5 rounded-full text-xs">
+                    <span class="w-1.5 h-1.5 rounded-full bg-gold-400 animate-ping"></span> Encuentro Semanal
+                </span>
+                <span class="text-stone-300">Todos los <strong class="text-white">Jueves • 7:00 p. m.</strong> (Santa Misa y Salón Parroquial)</span>
+            </div>
+            <a href="#contacto" class="text-gold-400 hover:text-gold-300 font-semibold inline-flex items-center gap-1 transition">
+                <span>Coordinar asistencia</span>
+                <i class="fa-solid fa-arrow-right text-[10px]"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- MODERN STICKY NAVBAR -->
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-xl border-b border-stone-200/80 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- BRAND IDENTITY -->
+                <a href="#inicio" class="flex items-center gap-3.5 group">
+                    <div class="relative w-12 h-12 rounded-2xl bg-gradient-to-br from-gold-400 via-gold-500 to-gold-700 p-0.5 shadow-md group-hover:shadow-glow transition">
+                        <div class="w-full h-full bg-brand-dark rounded-[14px] flex flex-col items-center justify-center text-center">
+                            <i class="fa-solid fa-cross text-gold-400 text-base"></i>
+                            <span class="text-[8px] font-extrabold tracking-widest text-gold-200 mt-0.5">J-XXIII</span>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="text-[11px] uppercase font-bold tracking-widest text-gold-700">Parroquia Santuario</p>
+                        <h1 class="text-base sm:text-lg font-extrabold text-brand-dark tracking-tight leading-none mt-0.5">SAN MARTÍN DE PORRES</h1>
+                        <p class="text-xs text-stone-500 font-medium mt-0.5">Movimiento de Retiros Parroquiales Juan XXIII</p>
+                    </div>
+                </a>
+
+                <!-- DESKTOP NAVIGATION -->
+                <div class="hidden lg:flex items-center space-x-8 text-sm font-semibold text-stone-600">
+                    <a href="#inicio" class="hover:text-brand-dark transition">Inicio</a>
+                    <a href="#identidad" class="hover:text-brand-dark transition">Identidad y Trípode</a>
+                    <a href="#camino" class="hover:text-brand-dark transition">Tu Camino Retirista</a>
+                    <a href="#reuniones" class="hover:text-brand-dark transition">Encuentros</a>
+                    <a href="#cantoral" class="hover:text-brand-dark transition">Cantoral</a>
+                    <a href="#contacto" class="bg-brand-dark hover:bg-brand-espresso text-gold-300 font-bold px-5 py-2.5 rounded-xl shadow-sm hover:shadow-md transition inline-flex items-center gap-2 border border-gold-500/30">
+                        <i class="fa-brands fa-whatsapp text-green-400 text-base"></i>
+                        <span>Contacto Directo</span>
+                    </a>
+                </div>
+
+                <!-- MOBILE MENU TRIGGER -->
+                <div class="lg:hidden">
+                    <button id="mobile-menu-btn" aria-label="Abrir menú" class="text-brand-dark p-2.5 rounded-xl hover:bg-stone-100 transition">
+                        <i class="fa-solid fa-bars-staggered text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- MOBILE NAVIGATION PANEL -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-stone-200 px-6 pt-3 pb-6 space-y-2 text-sm font-semibold text-stone-700 shadow-xl">
+            <a href="#inicio" class="block py-2.5 px-3 rounded-lg hover:bg-gold-50 hover:text-brand-dark">Inicio</a>
+            <a href="#identidad" class="block py-2.5 px-3 rounded-lg hover:bg-gold-50 hover:text-brand-dark">Identidad y Trípode</a>
+            <a href="#camino" class="block py-2.5 px-3 rounded-lg hover:bg-gold-50 hover:text-brand-dark">Tu Camino Retirista</a>
+            <a href="#reuniones" class="block py-2.5 px-3 rounded-lg hover:bg-gold-50 hover:text-brand-dark">Encuentros de Jueves</a>
+            <a href="#cantoral" class="block py-2.5 px-3 rounded-lg hover:bg-gold-50 hover:text-brand-dark">Cantoral Oficial</a>
+            <div class="pt-2">
+                <a href="#contacto" class="block text-center bg-brand-dark text-gold-300 py-3.5 rounded-xl font-bold shadow-md">
+                    <i class="fa-brands fa-whatsapp text-green-400 mr-1.5"></i> Solicitar Informes
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION: EDITORIAL & MODERN -->
+    <section id="inicio" class="relative overflow-hidden hero-mesh text-white py-20 lg:py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+                
+                <!-- LEFT COLUMN: VALUE PROPOSITION -->
+                <div class="lg:col-span-7 space-y-7 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2.5 bg-white/5 border border-gold-400/25 backdrop-blur-md px-4 py-1.5 rounded-full text-gold-300 text-xs font-semibold tracking-wide uppercase">
+                        <i class="fa-solid fa-church text-gold-400"></i>
+                        <span>Comunidad Parroquial • Evangelización y Servicio</span>
+                    </div>
+
+                    <h2 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.12]">
+                        ¿Eres Retirista <br>
+                        <span class="font-serif italic font-bold text-transparent bg-clip-text bg-gradient-to-r from-gold-300 via-gold-400 to-amber-200">
+                            Juan XXIII?
+                        </span>
+                    </h2>
+
+                    <p class="text-stone-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed font-normal">
+                        En la <strong class="text-white font-semibold">Parroquia Santuario San Martín de Porres</strong> caminamos juntos como comunidad viva. Aquí podrás perseverar en la fe, profundizar tu encuentro personal con Cristo y servir con alegría. Y si aún no has vivido tu retiro, <span class="text-gold-300 font-semibold">las puertas de nuestra familia siempre están abiertas para ti.</span>
+                    </p>
+
+                    <!-- SPIRITUAL MOTTO CALLOUT -->
+                    <div class="pt-1">
+                        <div class="inline-flex items-center gap-4 bg-white/[0.04] border border-gold-500/30 px-6 py-3.5 rounded-2xl backdrop-blur-sm">
+                            <div class="w-10 h-10 rounded-xl bg-brand-crimson/20 border border-brand-crimson/40 flex items-center justify-center text-red-400">
+                                <i class="fa-solid fa-heart-pulse text-lg"></i>
+                            </div>
+                            <div class="text-left">
+                                <p class="font-script text-3xl sm:text-4xl text-gold-300 leading-none">
+                                    "Con Cristo todo, sin Cristo nada"
+                                </p>
+                                <p class="text-[11px] uppercase tracking-widest text-stone-400 mt-1 font-semibold">Lema Espiritual del Movimiento</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PRIMARY CTA GROUP -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#contacto" class="w-full sm:w-auto bg-gradient-to-r from-gold-400 to-gold-600 hover:from-gold-300 hover:to-gold-500 text-brand-dark font-extrabold text-sm sm:text-base px-8 py-4 rounded-2xl shadow-glow transform hover:-translate-y-0.5 transition flex items-center justify-center gap-3">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span>Solicitar Informes Ahora</span>
+                        </a>
+                        <a href="#camino" class="w-full sm:w-auto bg-white/5 hover:bg-white/10 border border-white/15 text-white font-semibold text-sm sm:text-base px-7 py-4 rounded-2xl transition flex items-center justify-center gap-2.5">
+                            <i class="fa-solid fa-compass text-gold-400"></i>
+                            <span>Explorar el Movimiento</span>
+                        </a>
+                    </div>
+
+                    <!-- KEY METRICS / PILLARS -->
+                    <div class="pt-8 grid grid-cols-3 gap-6 border-t border-white/10 text-center lg:text-left">
+                        <div>
+                            <p class="text-gold-400 font-extrabold text-lg sm:text-2xl">Jueves</p>
+                            <p class="text-xs text-stone-400 mt-0.5">Comunidad Semanal</p>
+                        </div>
+                        <div class="border-x border-white/10 px-4">
+                            <p class="text-gold-400 font-extrabold text-lg sm:text-2xl">7:00 p. m.</p>
+                            <p class="text-xs text-stone-400 mt-0.5">Eucaristía y Salón</p>
+                        </div>
+                        <div>
+                            <p class="text-gold-400 font-extrabold text-lg sm:text-2xl">Trípode</p>
+                            <p class="text-xs text-stone-400 mt-0.5">Amor • Entrega • Sacrificio</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT COLUMN: MODERN EDITORIAL COLLAGE -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative mx-auto max-w-md">
+                        <!-- Main Editorial Card -->
+                        <div class="bg-brand-espresso/90 p-3 rounded-3xl border border-gold-500/30 shadow-2xl">
+                            <div class="relative h-80 sm:h-96 rounded-2xl overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1548625149-fc4a29cf7092?auto=format&fit=crop&w=900&q=85" alt="Adoración Eucarística en Comunidad" class="w-full h-full object-cover">
+                                <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-brand-dark/30 to-transparent"></div>
+                                <div class="absolute bottom-5 left-5 right-5 space-y-2">
+                                    <span class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-dark bg-gold-400 px-3 py-1 rounded-lg">
+                                        <i class="fa-solid fa-hands-praying"></i> Adoración y Fraternidad
+                                    </span>
+                                    <p class="text-white font-serif text-xl font-bold leading-snug">
+                                        "Un espacio vivo para renovar tu fe y caminar acompañado en la Iglesia."
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Floating Glass Stat Card -->
+                        <div class="hidden sm:flex items-center gap-3.5 absolute -bottom-6 -left-6 bg-white text-brand-dark p-4 rounded-2xl shadow-xl border border-stone-200 max-w-xs">
+                            <div class="w-12 h-12 rounded-xl bg-gold-100 text-gold-700 flex items-center justify-center text-xl flex-shrink-0">
+                                <i class="fa-solid fa-people-roof"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold uppercase tracking-wider text-gold-700">Santuario San Martín</p>
+                                <p class="text-sm font-extrabold text-brand-dark">Grupo Parroquial Activo</p>
+                                <p class="text-xs text-stone-500">Abierto a nuevos hermanos</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- IDENTIDAD Y EL TRÍPODE ESPIRITUAL -->
+    <section id="identidad" class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="max-w-3xl mx-auto text-center mb-16 space-y-4">
+                <span class="text-gold-700 uppercase font-extrabold tracking-widest text-xs bg-gold-50 border border-gold-200 px-3.5 py-1.5 rounded-full">
+                    Carisma y Espiritualidad
+                </span>
+                <h3 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-dark tracking-tight">
+                    El Trípode de Juan XXIII
+                </h3>
+                <p class="text-stone-600 text-base sm:text-lg leading-relaxed">
+                    Nuestra espiritualidad se sostiene sobre tres pilares evangélicos fundamentales que definen la identidad, el testimonio y el servicio apostólico de cada retirista.
+                </p>
+            </div>
+
+            <!-- 3 PILLARS GRID -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- PILLAR 1: AMOR -->
+                <div class="card-modern rounded-3xl p-8 flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-gold-400 to-gold-600"></div>
+                    <div class="space-y-5">
+                        <div class="flex items-center justify-between">
+                            <div class="w-14 h-14 bg-gold-100 text-gold-700 rounded-2xl flex items-center justify-center text-2xl">
+                                <i class="fa-solid fa-heart"></i>
+                            </div>
+                            <span class="font-serif italic text-4xl font-bold text-stone-200">01</span>
+                        </div>
+                        <h4 class="text-2xl font-extrabold text-brand-dark">Amor</h4>
+                        <p class="text-sm sm:text-base text-stone-600 leading-relaxed">
+                            Reconocer que Dios nos amó primero y nos invita a amar sin medida. El amor retirista se traduce en acogida fraterna, reconciliación familiar y caridad concreta hacia los más necesitados.
+                        </p>
+                    </div>
+                    <div class="mt-8 pt-4 border-t border-stone-100 flex items-center justify-between text-xs font-semibold text-gold-800">
+                        <span>Fundamento Bíblico: 1 Jn 4, 9-10</span>
+                        <i class="fa-solid fa-book-open text-gold-600"></i>
+                    </div>
+                </div>
+
+                <!-- PILLAR 2: ENTREGA -->
+                <div class="card-modern rounded-3xl p-8 flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-brand-terracotta to-amber-700"></div>
+                    <div class="space-y-5">
+                        <div class="flex items-center justify-between">
+                            <div class="w-14 h-14 bg-orange-100 text-brand-terracotta rounded-2xl flex items-center justify-center text-2xl">
+                                <i class="fa-solid fa-hand-holding-heart"></i>
+                            </div>
+                            <span class="font-serif italic text-4xl font-bold text-stone-200">02</span>
+                        </div>
+                        <h4 class="text-2xl font-extrabold text-brand-dark">Entrega</h4>
+                        <p class="text-sm sm:text-base text-stone-600 leading-relaxed">
+                            Responder con generosidad y disponibilidad al llamado de Cristo. Consiste en poner nuestros dones, tiempo y vida al servicio de la comunidad parroquial y la nueva evangelización.
+                        </p>
+                    </div>
+                    <div class="mt-8 pt-4 border-t border-stone-100 flex items-center justify-between text-xs font-semibold text-brand-terracotta">
+                        <span>Fundamento Bíblico: Flp 2, 5-7</span>
+                        <i class="fa-solid fa-hands-helping"></i>
+                    </div>
+                </div>
+
+                <!-- PILLAR 3: SACRIFICIO -->
+                <div class="card-modern rounded-3xl p-8 flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-red-600 to-brand-crimson"></div>
+                    <div class="space-y-5">
+                        <div class="flex items-center justify-between">
+                            <div class="w-14 h-14 bg-red-100 text-brand-crimson rounded-2xl flex items-center justify-center text-2xl">
+                                <i class="fa-solid fa-cross"></i>
+                            </div>
+                            <span class="font-serif italic text-4xl font-bold text-stone-200">03</span>
+                        </div>
+                        <h4 class="text-2xl font-extrabold text-brand-dark">Sacrificio</h4>
+                        <p class="text-sm sm:text-base text-stone-600 leading-relaxed">
+                            Ofrecer con alegría las renuncias y esfuerzos cotidianos unidos a la Cruz de Cristo, intercediendo activamente por la conversión y el retorno de los hermanos alejados de la Iglesia.
+                        </p>
+                    </div>
+                    <div class="mt-8 pt-4 border-t border-stone-100 flex items-center justify-between text-xs font-semibold text-brand-crimson">
+                        <span>Fundamento Bíblico: Lc 9, 23</span>
+                        <i class="fa-solid fa-fire-flame-curved"></i>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- INSTITUTIONAL BANNER: HISTORIA Y LEGADO -->
+            <div class="mt-16 bg-brand-dark rounded-3xl p-8 sm:p-12 text-white shadow-xl relative overflow-hidden border border-gold-500/20">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-8 space-y-4">
+                        <div class="inline-flex items-center gap-2 text-gold-400 text-xs font-bold uppercase tracking-widest">
+                            <i class="fa-solid fa-landmark"></i> Historia y Carisma Eclesial
+                        </div>
+                        <h4 class="text-2xl sm:text-3xl font-extrabold text-white leading-snug">
+                            Inspirados en el espíritu pastoral de San Juan XXIII
+                        </h4>
+                        <p class="text-stone-300 text-sm sm:text-base leading-relaxed">
+                            Fundado en 1971 por Nelson Rivera con una profunda espiritualidad cristocéntrica y mariana bajo el amparo de la <strong>Virgen del Carmen</strong>, el Movimiento de Retiros Parroquiales Juan XXIII trabaja en plena comunión con los párrocos para revitalizar la vida cristiana y acercar a quienes se encuentran distantes de los sacramentos.
+                        </p>
+                    </div>
+                    <div class="lg:col-span-4">
+                        <div class="bg-white/5 border border-gold-400/25 rounded-2xl p-6 text-center space-y-2">
+                            <div class="w-12 h-12 mx-auto rounded-full bg-gold-500/20 text-gold-400 flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-church"></i>
+                            </div>
+                            <p class="font-bold text-white text-base">Santuario San Martín de Porres</p>
+                            <p class="text-xs text-stone-400 leading-relaxed">Célula parroquial comprometida con la formación, el apostolado y la fraternidad.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- NEW INTERACTIVE MODULE: TU CAMINO RETIRISTA (RUTA INTERACTIVA + TEST DE DISCERNIMIENTO) -->
+    <section id="camino" class="py-24 bg-brand-cream border-y border-stone-200/80 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="max-w-3xl mx-auto text-center mb-14 space-y-4">
+                <span class="text-gold-700 uppercase font-extrabold tracking-widest text-xs bg-white border border-gold-200 px-3.5 py-1.5 rounded-full shadow-sm">
+                    Experiencia Interactiva
+                </span>
+                <h3 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-dark tracking-tight">
+                    Descubre Tu Camino en el Movimiento
+                </h3>
+                <p class="text-stone-600 text-base sm:text-lg">
+                    Explora las etapas de crecimiento espiritual en nuestra parroquia o realiza un breve diagnóstico interactivo para conocer cuál es tu siguiente paso hoy.
+                </p>
+            </div>
+
+            <!-- INTERACTIVE STEPPER: LAS 3 ETAPAS DEL MOVIMIENTO -->
+            <div class="bg-white rounded-3xl shadow-soft border border-stone-200/90 p-6 sm:p-10 mb-12">
+                <div class="flex flex-col md:flex-row items-center justify-between gap-4 border-b border-stone-100 pb-8 mb-8">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-gold-700">Mapa de Formación</span>
+                        <h4 class="text-xl sm:text-2xl font-extrabold text-brand-dark mt-1">¿Cómo se vive la experiencia Juan XXIII?</h4>
+                    </div>
+
+                    <!-- STAGE SELECTOR TABS -->
+                    <div class="flex flex-wrap gap-2 bg-stone-100 p-1.5 rounded-2xl w-full md:w-auto">
+                        <button onclick="setStage(0)" id="stage-tab-0" class="step-pill active flex-1 md:flex-none px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">
+                            1. El Llamado
+                        </button>
+                        <button onclick="setStage(1)" id="stage-tab-1" class="step-pill flex-1 md:flex-none px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-stone-600 hover:text-brand-dark transition">
+                            2. El Retiro
+                        </button>
+                        <button onclick="setStage(2)" id="stage-tab-2" class="step-pill flex-1 md:flex-none px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-stone-600 hover:text-brand-dark transition">
+                            3. Perseverancia
+                        </button>
+                    </div>
+                </div>
+
+                <!-- DYNAMIC STAGE CONTENT -->
+                <div id="stage-content" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <!-- Injected dynamically via JS -->
+                </div>
+            </div>
+
+            <!-- INTERACTIVE QUIZ / ORIENTADOR PERSONALIZADO -->
+            <div class="bg-gradient-to-br from-brand-dark via-brand-espresso to-brand-dark rounded-3xl p-8 sm:p-12 text-white shadow-2xl border border-gold-500/30">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                    
+                    <div class="lg:col-span-5 space-y-4">
+                        <span class="inline-flex items-center gap-2 bg-gold-500/20 text-gold-300 border border-gold-400/30 text-xs font-bold px-3.5 py-1 rounded-full">
+                            <i class="fa-solid fa-sparkles"></i> Orientador Personalizado
+                        </span>
+                        <h4 class="text-2xl sm:text-3xl font-extrabold text-white leading-tight">
+                            ¿Cuál es tu situación actual frente a la fe?
+                        </h4>
+                        <p class="text-stone-300 text-sm sm:text-base leading-relaxed">
+                            Selecciona la opción que mejor te identifique en este momento y recibe una recomendación pastoral concreta junto con un enlace directo para acompañarte este jueves.
+                        </p>
+                    </div>
+
+                    <div class="lg:col-span-7 bg-white/[0.04] border border-white/10 rounded-2xl p-6 sm:p-8 backdrop-blur-md">
+                        <div id="quiz-options" class="space-y-3">
+                            <button onclick="selectProfile('nuevo')" class="w-full text-left p-4 rounded-xl bg-white/5 hover:bg-gold-500/20 border border-white/10 hover:border-gold-400/50 transition flex items-center justify-between group">
+                                <div class="flex items-center gap-3.5">
+                                    <div class="w-10 h-10 rounded-lg bg-gold-500/20 text-gold-300 flex items-center justify-center font-bold">A</div>
+                                    <div>
+                                        <p class="font-bold text-white text-sm sm:text-base">Aún no he vivido un Retiro Juan XXIII</p>
+                                        <p class="text-xs text-stone-400">Busco acercarme más a Dios y conocer el movimiento.</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-chevron-right text-stone-400 group-hover:text-gold-400 transition"></i>
+                            </button>
+
+                            <button onclick="selectProfile('retirista_alejado')" class="w-full text-left p-4 rounded-xl bg-white/5 hover:bg-gold-500/20 border border-white/10 hover:border-gold-400/50 transition flex items-center justify-between group">
+                                <div class="flex items-center gap-3.5">
+                                    <div class="w-10 h-10 rounded-lg bg-gold-500/20 text-gold-300 flex items-center justify-center font-bold">B</div>
+                                    <div>
+                                        <p class="font-bold text-white text-sm sm:text-base">Ya hice mi retiro, pero hace tiempo no asisto</p>
+                                        <p class="text-xs text-stone-400">Quiero reencontrarme con la comunidad y perseverar.</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-chevron-right text-stone-400 group-hover:text-gold-400 transition"></i>
+                            </button>
+
+                            <button onclick="selectProfile('activo')" class="w-full text-left p-4 rounded-xl bg-white/5 hover:bg-gold-500/20 border border-white/10 hover:border-gold-400/50 transition flex items-center justify-between group">
+                                <div class="flex items-center gap-3.5">
+                                    <div class="w-10 h-10 rounded-lg bg-gold-500/20 text-gold-300 flex items-center justify-center font-bold">C</div>
+                                    <div>
+                                        <p class="font-bold text-white text-sm sm:text-base">Soy retirista activo y deseo servir en la parroquia</p>
+                                        <p class="text-xs text-stone-400">Quiero integrarme al grupo de San Martín de Porres.</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-chevron-right text-stone-400 group-hover:text-gold-400 transition"></i>
+                            </button>
+                        </div>
+
+                        <!-- RESULT PANEL (HIDDEN INITIALLY) -->
+                        <div id="quiz-result" class="hidden space-y-5">
+                            <div class="flex items-start justify-between gap-4 border-b border-white/10 pb-4">
+                                <div>
+                                    <span id="result-badge" class="text-xs font-bold uppercase tracking-wider text-gold-400">Tu Ruta Recomendada</span>
+                                    <h5 id="result-title" class="text-xl font-extrabold text-white mt-1">Título</h5>
+                                </div>
+                                <button onclick="resetQuiz()" class="text-xs text-stone-400 hover:text-white underline">
+                                    Cambiar opción
+                                </button>
+                            </div>
+                            <p id="result-desc" class="text-sm text-stone-300 leading-relaxed"></p>
+                            <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                                <a id="result-wa-link" href="#contacto" target="_blank" class="flex-1 bg-gold-500 hover:bg-gold-400 text-brand-dark font-extrabold py-3 px-5 rounded-xl text-center text-sm transition flex items-center justify-center gap-2">
+                                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                                    <span id="result-cta-text">Hablar con un Coordinador</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ENCUENTROS SEMANALES Y CUENTA REGRESIVA -->
+    <section id="reuniones" class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="bg-brand-dark rounded-3xl p-8 sm:p-14 text-white shadow-2xl border border-gold-500/25 relative overflow-hidden">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    
+                    <!-- LEFT: SCHEDULE DETAILS -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="inline-flex items-center gap-2 bg-gold-500/20 text-gold-300 border border-gold-400/30 font-bold px-4 py-1.5 rounded-full text-xs uppercase tracking-widest">
+                            <i class="fa-regular fa-calendar-check"></i> Agenda Semanal
+                        </div>
+
+                        <h3 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight">
+                            Nos congregamos <br>
+                            <span class="text-gold-400">Todos los Jueves</span>
+                        </h3>
+
+                        <p class="text-stone-300 text-base leading-relaxed">
+                            La perseverancia comunitaria es el corazón de nuestro movimiento. Cada jueves nos reunimos en nuestra parroquia para alimentarnos de la Eucaristía y fortalecer los lazos de amistad en Cristo.
+                        </p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                            <!-- CARD 1 -->
+                            <div class="bg-white/[0.04] p-5 rounded-2xl border border-white/10 space-y-2">
+                                <div class="w-10 h-10 bg-gold-500/20 text-gold-400 rounded-xl flex items-center justify-center text-lg">
+                                    <i class="fa-solid fa-church"></i>
+                                </div>
+                                <h5 class="font-bold text-white text-base">1. Santa Misa • 7:00 p. m.</h5>
+                                <p class="text-stone-400 text-xs leading-relaxed">Celebración Eucarística en el Templo de la Parroquia Santuario San Martín de Porres.</p>
+                            </div>
+
+                            <!-- CARD 2 -->
+                            <div class="bg-white/[0.04] p-5 rounded-2xl border border-white/10 space-y-2">
+                                <div class="w-10 h-10 bg-gold-500/20 text-gold-400 rounded-xl flex items-center justify-center text-lg">
+                                    <i class="fa-solid fa-users"></i>
+                                </div>
+                                <h5 class="font-bold text-white text-base">2. Salón Parroquial</h5>
+                                <p class="text-stone-400 text-xs leading-relaxed">Al finalizar la Misa pasamos al salón parroquial para compartir formación, oración y fraternidad.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- RIGHT: LIVE COUNTDOWN WIDGET -->
+                    <div class="lg:col-span-5 bg-white/[0.03] border border-gold-400/30 p-7 sm:p-8 rounded-3xl text-center space-y-6 backdrop-blur-md">
+                        <div class="space-y-1">
+                            <span class="text-xs uppercase font-bold text-gold-400 tracking-widest">Próxima Cita Comunitaria</span>
+                            <h4 class="text-xl font-extrabold text-white">Falta muy poco para vernos</h4>
+                        </div>
+
+                        <div class="grid grid-cols-4 gap-2.5 text-center" id="countdown-timer">
+                            <div class="bg-brand-dark/90 p-3.5 rounded-2xl border border-gold-500/30">
+                                <span id="days" class="block text-2xl sm:text-3xl font-black text-gold-400">00</span>
+                                <span class="text-[10px] text-stone-400 uppercase font-bold tracking-wider">Días</span>
+                            </div>
+                            <div class="bg-brand-dark/90 p-3.5 rounded-2xl border border-gold-500/30">
+                                <span id="hours" class="block text-2xl sm:text-3xl font-black text-gold-400">00</span>
+                                <span class="text-[10px] text-stone-400 uppercase font-bold tracking-wider">Horas</span>
+                            </div>
+                            <div class="bg-brand-dark/90 p-3.5 rounded-2xl border border-gold-500/30">
+                                <span id="minutes" class="block text-2xl sm:text-3xl font-black text-gold-400">00</span>
+                                <span class="text-[10px] text-stone-400 uppercase font-bold tracking-wider">Min</span>
+                            </div>
+                            <div class="bg-brand-dark/90 p-3.5 rounded-2xl border border-gold-500/30">
+                                <span id="seconds" class="block text-2xl sm:text-3xl font-black text-gold-400">00</span>
+                                <span class="text-[10px] text-stone-400 uppercase font-bold tracking-wider">Seg</span>
+                            </div>
+                        </div>
+
+                        <a href="#contacto" class="block w-full bg-gold-500 hover:bg-gold-400 text-brand-dark font-extrabold py-4 px-6 rounded-2xl shadow-lg transition text-sm">
+                            <i class="fa-brands fa-whatsapp mr-1.5 text-base"></i> Confirmar Asistencia este Jueves
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CANTORAL OFICIAL INTERACTIVO -->
+    <section id="cantoral" class="py-24 bg-brand-cream border-t border-stone-200/80 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="max-w-2xl mx-auto text-center mb-14 space-y-3">
+                <span class="text-gold-700 uppercase font-extrabold tracking-widest text-xs bg-white border border-gold-200 px-3.5 py-1.5 rounded-full shadow-sm">
+                    Alabanza y Fraternidad
+                </span>
+                <h3 class="text-3xl sm:text-4xl font-extrabold text-brand-dark tracking-tight">
+                    Cantoral del Movimiento Juan XXIII
+                </h3>
+                <p class="text-stone-600 text-sm sm:text-base">
+                    Acompaña nuestros encuentros con los himnos emblemáticos que animan la fe y la unidad de los retiristas.
+                </p>
+            </div>
+
+            <!-- MODERN AUDIO & LYRICS PLAYER -->
+            <div class="bg-brand-dark rounded-3xl shadow-2xl overflow-hidden border border-gold-500/25 grid grid-cols-1 lg:grid-cols-12">
+                
+                <!-- LEFT: TRACKLIST & CONTROLS -->
+                <div class="lg:col-span-5 p-6 sm:p-8 bg-black/30 border-b lg:border-b-0 lg:border-r border-white/10 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <h4 class="text-gold-400 font-bold uppercase text-xs tracking-widest flex items-center gap-2">
+                            <i class="fa-solid fa-music"></i> Repertorio Retirista
+                        </h4>
+
+                        <div class="space-y-2.5" id="song-list">
+                            <button onclick="selectSong(0)" id="song-btn-0" class="w-full text-left p-4 rounded-2xl border border-gold-500/40 bg-gold-500/15 text-white font-bold flex items-center justify-between transition">
+                                <div class="flex items-center gap-3">
+                                    <span class="w-8 h-8 rounded-lg bg-gold-500 text-brand-dark flex items-center justify-center text-xs font-black">01</span>
+                                    <div>
+                                        <p class="text-sm font-bold text-gold-200">Himno Juan XXIII</p>
+                                        <p class="text-[11px] text-stone-400 font-normal">Canto oficial de identidad</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-volume-high text-gold-400 text-xs"></i>
+                            </button>
+
+                            <button onclick="selectSong(1)" id="song-btn-1" class="w-full text-left p-4 rounded-2xl border border-white/10 text-stone-200 hover:bg-white/5 font-bold flex items-center justify-between transition">
+                                <div class="flex items-center gap-3">
+                                    <span class="w-8 h-8 rounded-lg bg-white/10 text-gold-300 flex items-center justify-center text-xs font-black">02</span>
+                                    <div>
+                                        <p class="text-sm font-bold">Con Cristo Todo, Sin Cristo Nada</p>
+                                        <p class="text-[11px] text-stone-400 font-normal">Lema de vida y entrega</p>
+                                    </div>
+                                </div>
+                            </button>
+
+                            <button onclick="selectSong(2)" id="song-btn-2" class="w-full text-left p-4 rounded-2xl border border-white/10 text-stone-200 hover:bg-white/5 font-bold flex items-center justify-between transition">
+                                <div class="flex items-center gap-3">
+                                    <span class="w-8 h-8 rounded-lg bg-white/10 text-gold-300 flex items-center justify-center text-xs font-black">03</span>
+                                    <div>
+                                        <p class="text-sm font-bold">De Colores</p>
+                                        <p class="text-[11px] text-stone-400 font-normal">Alegría de vivir en gracia</p>
+                                    </div>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- AUDIO TRANSPORT -->
+                    <div class="pt-5 border-t border-white/10 flex items-center gap-4">
+                        <button onclick="toggleAudio()" id="play-pause-btn" aria-label="Reproducir o pausar melodía" class="w-14 h-14 bg-gradient-to-br from-gold-400 to-gold-600 text-brand-dark rounded-2xl shadow-lg hover:scale-105 transition flex items-center justify-center text-lg flex-shrink-0">
+                            <i class="fa-solid fa-play ml-0.5" id="play-icon"></i>
+                        </button>
+                        <div>
+                            <p class="text-xs font-bold text-white uppercase tracking-wider">Guía Melódica</p>
+                            <p id="player-status" class="text-xs text-stone-400 mt-0.5">Presiona reproducir para escuchar la melodía</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT: LYRICS READER -->
+                <div class="lg:col-span-7 p-6 sm:p-10 flex flex-col justify-between text-white space-y-6">
+                    <div>
+                        <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-6">
+                            <div>
+                                <span class="text-[11px] uppercase tracking-widest text-gold-400 font-bold">Letra Oficial</span>
+                                <h4 id="current-title" class="text-2xl font-extrabold text-white mt-0.5">Himno Juan XXIII</h4>
+                            </div>
+                            <span class="text-xs text-stone-300 bg-white/5 px-3.5 py-1.5 rounded-xl border border-white/10">
+                                <i class="fa-solid fa-book-open text-gold-400 mr-1.5"></i> Cantoral
+                            </span>
+                        </div>
+
+                        <div id="current-lyrics" class="space-y-4 font-serif text-base sm:text-lg leading-relaxed text-stone-200 bg-black/25 p-6 sm:p-8 rounded-2xl max-h-80 overflow-y-auto border border-white/5">
+                            <!-- Injected dynamically via JS -->
+                        </div>
+                    </div>
+
+                    <div class="flex items-center justify-between text-xs text-stone-400 pt-2">
+                        <span><i class="fa-solid fa-quote-left text-gold-500 mr-1.5"></i> "Quien canta ora dos veces" — San Agustín</span>
+                        <span class="text-gold-400 font-semibold">Parroquia San Martín de Porres</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACTO DIRECTO Y COORDINACIÓN POR WHATSAPP -->
+    <section id="contacto" class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="max-w-3xl mx-auto text-center mb-14 space-y-3">
+                <span class="text-gold-700 uppercase font-extrabold tracking-widest text-xs bg-gold-50 border border-gold-200 px-3.5 py-1.5 rounded-full">
+                    Atención Fraterna
+                </span>
+                <h3 class="text-3xl sm:text-4xl font-extrabold text-brand-dark tracking-tight">
+                    Comunícate con Nuestros Coordinadores
+                </h3>
+                <p class="text-stone-600 text-base">
+                    ¿Deseas información sobre el próximo retiro o sumarte a nuestras reuniones de los jueves? Escríbenos directamente por WhatsApp.
+                </p>
+            </div>
+
+            <!-- COORDINATORS DIRECT CARDS -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto mb-12">
+                
+                <!-- COORDINATOR 1: MARTÍN ALAYO -->
+                <div class="card-modern p-6 sm:p-7 rounded-3xl flex items-center justify-between gap-4">
+                    <div class="space-y-1.5">
+                        <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-gold-700 bg-gold-50 px-2.5 py-0.5 rounded-md border border-gold-200">
+                            Informes e Inscripciones
+                        </span>
+                        <h4 class="text-2xl font-extrabold text-brand-dark">Martín Alayo</h4>
+                        <p class="text-stone-600 font-semibold text-base flex items-center gap-2">
+                            <i class="fa-solid fa-phone-volume text-gold-600 text-sm"></i>
+                            <span>933 122 096</span>
+                        </p>
+                    </div>
+                    <a href="https://wa.me/51933122096?text=Hola%20Mart%C3%ADn%2C%20quisiera%20recibir%20informes%20sobre%20el%20Movimiento%20Juan%20XXIII%20en%20la%20Parroquia%20Santuario%20San%20Mart%C3%ADn%20de%20Porres." target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp a Martín Alayo" class="w-14 h-14 bg-emerald-600 hover:bg-emerald-500 text-white rounded-2xl flex items-center justify-center text-2xl shadow-md hover:shadow-lg transition transform hover:scale-105 flex-shrink-0">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                </div>
+
+                <!-- COORDINATOR 2: CARLOS ANCHANTE -->
+                <div class="card-modern p-6 sm:p-7 rounded-3xl flex items-center justify-between gap-4">
+                    <div class="space-y-1.5">
+                        <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-gold-700 bg-gold-50 px-2.5 py-0.5 rounded-md border border-gold-200">
+                            Informes e Inscripciones
+                        </span>
+                        <h4 class="text-2xl font-extrabold text-brand-dark">Carlos Anchante</h4>
+                        <p class="text-stone-600 font-semibold text-base flex items-center gap-2">
+                            <i class="fa-solid fa-phone-volume text-gold-600 text-sm"></i>
+                            <span>930 810 704</span>
+                        </p>
+                    </div>
+                    <a href="https://wa.me/51930810704?text=Hola%20Carlos%2C%20quisiera%20recibir%20informes%20sobre%20el%20Movimiento%20Juan%20XXIII%20en%20la%20Parroquia%20Santuario%20San%20Mart%C3%ADn%20de%20Porres." target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp a Carlos Anchante" class="w-14 h-14 bg-emerald-600 hover:bg-emerald-500 text-white rounded-2xl flex items-center justify-center text-2xl shadow-md hover:shadow-lg transition transform hover:scale-105 flex-shrink-0">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- CUSTOM WHATSAPP MESSAGE COMPOSER -->
+            <div class="max-w-2xl mx-auto bg-brand-cream p-7 sm:p-10 rounded-3xl border border-stone-200 shadow-soft">
+                <div class="text-center mb-6 space-y-1">
+                    <h4 class="text-xl font-extrabold text-brand-dark">
+                        Asistente de Consulta Rápida
+                    </h4>
+                    <p class="text-xs sm:text-sm text-stone-500">Personaliza tu mensaje y ábrelo directamente en WhatsApp con un clic.</p>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label for="wa-recipient" class="block text-xs text-stone-700 uppercase font-bold mb-1.5">Coordinador</label>
+                            <select id="wa-recipient" class="w-full px-4 py-3.5 rounded-xl bg-white text-brand-dark border border-stone-300 focus:ring-2 focus:ring-gold-500 focus:border-transparent outline-none text-sm font-medium">
+                                <option value="51933122096">Martín Alayo (933 122 096)</option>
+                                <option value="51930810704">Carlos Anchante (930 810 704)</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="wa-topic" class="block text-xs text-stone-700 uppercase font-bold mb-1.5">Motivo de consulta</label>
+                            <select id="wa-topic" class="w-full px-4 py-3.5 rounded-xl bg-white text-brand-dark border border-stone-300 focus:ring-2 focus:ring-gold-500 focus:border-transparent outline-none text-sm font-medium">
+                                <option value="retiro">Vivir mi primer Retiro Juan XXIII</option>
+                                <option value="jueves">Asistir este jueves (Misa 7:00 p. m.)</option>
+                                <option value="reincorporacion">Reincorporarme como retirista</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="wa-name" class="block text-xs text-stone-700 uppercase font-bold mb-1.5">Tu Nombre (Opcional)</label>
+                        <input type="text" id="wa-name" placeholder="Escribe tu nombre para presentarte..." class="w-full px-4 py-3.5 rounded-xl bg-white text-brand-dark border border-stone-300 focus:ring-2 focus:ring-gold-500 focus:border-transparent outline-none text-sm">
+                    </div>
+
+                    <button onclick="sendWhatsAppCustom()" class="w-full bg-brand-dark hover:bg-brand-espresso text-gold-300 font-extrabold py-4 px-6 rounded-2xl shadow-lg transition flex items-center justify-center gap-3 text-sm sm:text-base mt-2">
+                        <i class="fa-brands fa-whatsapp text-emerald-400 text-xl"></i>
+                        <span>Iniciar Conversación por WhatsApp</span>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-brand-dark text-stone-400 py-14 border-t border-gold-500/20 text-xs sm:text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+                
+                <div class="flex items-center gap-3.5">
+                    <div class="w-11 h-11 bg-gold-500/15 rounded-xl flex items-center justify-center text-gold-400 border border-gold-500/30">
+                        <i class="fa-solid fa-cross text-base"></i>
+                    </div>
+                    <div>
+                        <p class="font-extrabold text-white text-base">Parroquia Santuario San Martín de Porres</p>
+                        <p class="text-xs text-gold-400 font-medium">Movimiento de Retiros Parroquiales Juan XXIII • Perú</p>
+                    </div>
+                </div>
+
+                <div class="font-script text-gold-300 text-3xl font-bold">
+                    "Con Cristo todo, sin Cristo nada"
+                </div>
+
+            </div>
+
+            <div class="border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-500">
+                <p>© Movimiento Juan XXIII — Parroquia Santuario San Martín de Porres.</p>
+                <p class="font-semibold text-stone-400 tracking-wider uppercase">Amor • Entrega • Sacrificio</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT INTERACTIVITY -->
+    <script>
+        // 1. MOBILE MENU TOGGLE
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // 2. COUNTDOWN TIMER TO NEXT THURSDAY AT 7:00 PM
+        function updateCountdown() {
+            const now = new Date();
+            const nextThursday = new Date();
+            let dayOffset = (4 - now.getDay() + 7) % 7;
+            
+            if (dayOffset === 0 && (now.getHours() > 19 || (now.getHours() === 19 && now.getMinutes() > 0))) {
+                dayOffset = 7;
+            }
+            
+            nextThursday.setDate(now.getDate() + dayOffset);
+            nextThursday.setHours(19, 0, 0, 0);
+
+            const diff = nextThursday - now;
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+            const minutes = Math.floor((diff / 1000 / 60) % 60);
+            const seconds = Math.floor((diff / 1000) % 60);
+
+            document.getElementById('days').innerText = String(days).padStart(2, '0');
+            document.getElementById('hours').innerText = String(hours).padStart(2, '0');
+            document.getElementById('minutes').innerText = String(minutes).padStart(2, '0');
+            document.getElementById('seconds').innerText = String(seconds).padStart(2, '0');
+        }
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+
+        // 3. INTERACTIVE STAGE STEPPER ("TU CAMINO EN EL MOVIMIENTO")
+        const stages = [
+            {
+                badge: "Etapa 01 • Acogida y Preparación",
+                title: "El Llamado y la Invitación",
+                desc: "Todo comienza con una invitación fraterna. No se requieren conocimientos teológicos previos; basta tener el corazón abierto para escuchar la voz de Dios. Nuestros coordinadores te acompañan y orientan antes de vivir tu experiencia.",
+                highlights: [
+                    "Acompañamiento personalizado previo al retiro",
+                    "Oración de intercesión de toda la comunidad parroquial",
+                    "Integración cálida en el grupo de la Parroquia San Martín de Porres"
+                ],
+                icon: "fa-envelope-open-text",
+                quote: "«Vengan y lo verán» (Juan 1, 39)"
+            },
+            {
+                badge: "Etapa 02 • Encuentro Personal",
+                title: "La Experiencia del Retiro",
+                desc: "Un fin de semana intensivo de gracia, reflexión, sacramentos y fraternidad. Es un espacio apartado del ruido cotidiano donde cada participante experimenta de manera viva el amor misericordioso de Cristo.",
+                highlights: [
+                    "Charlas testimoniales basadas en la vida real",
+                    "Reconciliación sacramental y Adoración Eucarística",
+                    "Renovación profunda del sentido de vida y familia"
+                ],
+                icon: "fa-sun",
+                quote: "«Con Cristo todo, sin Cristo nada»"
+            },
+            {
+                badge: "Etapa 03 • Vida en Comunidad",
+                title: "Perseverancia y Apostolado",
+                desc: "El retiro no es el final, sino el inicio de una nueva vida en la Iglesia. Nos reunimos todos los jueves a las 7:00 p. m. para celebrar la Eucaristía, compartir en el salón parroquial y servir en la evangelización.",
+                highlights: [
+                    "Santa Misa y reunión semanal cada jueves (7:00 p. m.)",
+                    "Formación continua en el Trípode: Amor, Entrega y Sacrificio",
+                    "Servicio activo en las pastorales del Santuario San Martín de Porres"
+                ],
+                icon: "fa-people-carry-box",
+                quote: "«Perseveraban en la enseñanza de los apóstoles y en la fracción del pan» (Hch 2, 42)"
+            }
+        ];
+
+        function setStage(index) {
+            const stage = stages[index];
+            for (let i = 0; i < 3; i++) {
+                const tab = document.getElementById(`stage-tab-${i}`);
+                if (i === index) {
+                    tab.className = "step-pill active flex-1 md:flex-none px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition";
+                } else {
+                    tab.className = "step-pill flex-1 md:flex-none px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-stone-600 hover:text-brand-dark transition";
+                }
+            }
+
+            const container = document.getElementById('stage-content');
+            container.innerHTML = `
+                <div class="lg:col-span-7 space-y-5">
+                    <span class="inline-block text-xs font-extrabold uppercase tracking-wider text-gold-700 bg-gold-50 px-3 py-1 rounded-lg border border-gold-200">
+                        ${stage.badge}
+                    </span>
+                    <h5 class="text-2xl sm:text-3xl font-extrabold text-brand-dark">${stage.title}</h5>
+                    <p class="text-stone-600 text-sm sm:text-base leading-relaxed">${stage.desc}</p>
+                    <ul class="space-y-2.5 pt-2">
+                        ${stage.highlights.map(item => `
+                            <li class="flex items-start gap-2.5 text-sm text-stone-700 font-medium">
+                                <i class="fa-solid fa-circle-check text-gold-600 mt-1"></i>
+                                <span>${item}</span>
+                            </li>
+                        `).join('')}
+                    </ul>
+                </div>
+                <div class="lg:col-span-5">
+                    <div class="bg-brand-cream border border-gold-200/80 rounded-2xl p-7 text-center space-y-4">
+                        <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-gold-400 to-gold-600 text-brand-dark flex items-center justify-center text-2xl shadow-md">
+                            <i class="fa-solid ${stage.icon}"></i>
+                        </div>
+                        <p class="font-serif italic text-lg text-brand-dark font-semibold">${stage.quote}</p>
+                        <a href="#contacto" class="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-gold-800 hover:text-brand-dark transition pt-2">
+                            <span>Solicitar orientación sobre esta etapa</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            `;
+        }
+        setStage(0);
+
+        // 4. INTERACTIVE DISCERNMENT QUIZ
+        const profiles = {
+            nuevo: {
+                badge: "Tu Ruta Recomendada • Nuevo Hermano",
+                title: "¡Este es tu momento de acercarte a Dios!",
+                desc: "No necesitas haber vivido un retiro antes para conocernos. Te invitamos este jueves a las 7:00 p. m. a la Santa Misa en la Parroquia Santuario San Martín de Porres y luego al salón parroquial para darte la bienvenida e informarte sobre el próximo retiro.",
+                cta: "Pedir informes sobre el próximo retiro",
+                waMsg: "Hola, aún no he vivido un Retiro Juan XXIII pero me gustaría recibir informes para participar."
+            },
+            retirista_alejado: {
+                badge: "Tu Ruta Recomendada • Reencuentro Fraterno",
+                title: "¡Bienvenido de vuelta a casa, hermano retirista!",
+                desc: "El Señor siempre nos espera con los brazos abiertos. Retomar tu vida de comunidad este jueves a las 7:00 p. m. renovará la alegría de tu retiro. Te esperamos con mucho cariño en el salón parroquial.",
+                cta: "Avisar que vuelvo este jueves",
+                waMsg: "Hola, soy retirista Juan XXIII y deseo reincorporarme a las reuniones de los jueves en la Parroquia San Martín de Porres."
+            },
+            activo: {
+                badge: "Tu Ruta Recomendada • Servicio y Perseverancia",
+                title: "¡Súmate al equipo parroquial de San Martín de Porres!",
+                desc: "Tu testimonio y entrega son fundamentales para seguir ganando almas para Cristo. Acompáñanos este jueves en la Eucaristía de las 7:00 p. m. y coordinemos juntos las próximas actividades apostólicas.",
+                cta: "Coordinar con los dirigentes",
+                waMsg: "Hola, soy retirista activo y deseo integrarme a la comunidad de la Parroquia Santuario San Martín de Porres."
+            }
+        };
+
+        function selectProfile(key) {
+            const p = profiles[key];
+            document.getElementById('quiz-options').classList.add('hidden');
+            const res = document.getElementById('quiz-result');
+            res.classList.remove('hidden');
+
+            document.getElementById('result-badge').innerText = p.badge;
+            document.getElementById('result-title').innerText = p.title;
+            document.getElementById('result-desc').innerText = p.desc;
+            document.getElementById('result-cta-text').innerText = p.cta;
+            document.getElementById('result-wa-link').href = `https://wa.me/51933122096?text=${encodeURIComponent(p.waMsg)}`;
+        }
+
+        function resetQuiz() {
+            document.getElementById('quiz-result').classList.add('hidden');
+            document.getElementById('quiz-options').classList.remove('hidden');
+        }
+
+        // 5. CANTORAL & SYNTH AUDIO PLAYER
+        const songs = [
+            {
+                title: "Himno Juan XXIII",
+                lyrics: `Juan XXIII, es el movimiento<br>que abrió las puertas de mi corazón.<br>Me ha presentado en mi Retiro<br>a un Cristo vivo de amor y perdón.<br><br>El movimiento es mi familia,<br>es el reflejo de mi conversión;<br>y te lo canto con alegría<br>en este himno mensaje de amor.<br><br><strong class="text-gold-300 font-sans text-sm uppercase tracking-wider">Coro:</strong><br>Somos Iglesia y trabajamos en la Parroquia en estrecha unión,<br>con sacerdotes que son de Cristo, que nos confiesan con el corazón.`,
+                notes: [261.63, 293.66, 329.63, 349.23, 392.00, 440.00, 493.88, 523.25]
+            },
+            {
+                title: "Con Cristo Todo, Sin Cristo Nada",
+                lyrics: `Con Cristo todo, sin Cristo nada,<br>con Él debemos siempre caminar.<br>Con Cristo todo, sin Cristo nada,<br>nos ha llamado para perdonar y amar.<br><br>Un trípode firme nos sostiene hoy:<br>el Amor, la Entrega y el Sacrificio,<br>dando la vida con generosidad<br>al servicio de nuestro Señor.`,
+                notes: [329.63, 392.00, 440.00, 392.00, 329.63, 293.66, 261.63]
+            },
+            {
+                title: "De Colores",
+                lyrics: `De colores, de colores se visten los campos en la primavera.<br>De colores, de colores son los pajarillos que vienen de fuera.<br>De colores, de colores es el arco iris que vemos lucir.<br><br>Y por eso los grandes amores de muchos colores me gustan a mí.<br>Jubilosos vivamos en gracia puesto que se puede,<br>difundiendo la luz que ilumina la gracia divina del gran ideal.`,
+                notes: [392.00, 440.00, 493.88, 523.25, 587.33, 659.25]
+            }
+        ];
+
+        let currentSongIndex = 0;
+        let isPlaying = false;
+        let audioCtx = null;
+        let melodyInterval = null;
+
+        function selectSong(index) {
+            currentSongIndex = index;
+            document.getElementById('current-title').innerText = songs[index].title;
+            document.getElementById('current-lyrics').innerHTML = songs[index].lyrics;
+
+            for (let i = 0; i < 3; i++) {
+                const btn = document.getElementById(`song-btn-${i}`);
+                if (i === index) {
+                    btn.className = "w-full text-left p-4 rounded-2xl border border-gold-500/40 bg-gold-500/15 text-white font-bold flex items-center justify-between transition";
+                } else {
+                    btn.className = "w-full text-left p-4 rounded-2xl border border-white/10 text-stone-200 hover:bg-white/5 font-bold flex items-center justify-between transition";
+                }
+            }
+
+            if (isPlaying) {
+                stopMelody();
+                playMelody();
+            }
+        }
+        selectSong(0);
+
+        function toggleAudio() {
+            if (!audioCtx) {
+                audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            }
+            if (isPlaying) {
+                stopMelody();
+            } else {
+                playMelody();
+            }
+        }
+
+        function playMelody() {
+            if (!audioCtx) return;
+            if (audioCtx.state === 'suspended') audioCtx.resume();
+            isPlaying = true;
+            document.getElementById('play-icon').className = "fa-solid fa-pause";
+            document.getElementById('player-status').innerText = "Reproduciendo: " + songs[currentSongIndex].title;
+
+            const notes = songs[currentSongIndex].notes;
+            let step = 0;
+            melodyInterval = setInterval(() => {
+                playTone(notes[step % notes.length], 0.35);
+                step++;
+            }, 460);
+        }
+
+        function stopMelody() {
+            isPlaying = false;
+            if (melodyInterval) clearInterval(melodyInterval);
+            document.getElementById('play-icon').className = "fa-solid fa-play ml-0.5";
+            document.getElementById('player-status').innerText = "Presiona reproducir para escuchar la melodía";
+        }
+
+        function playTone(freq, duration) {
+            try {
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+                gain.gain.setValueAtTime(0.12, audioCtx.currentTime);
+                gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
+
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start();
+                osc.stop(audioCtx.currentTime + duration);
+            } catch (e) {}
+        }
+
+        // 6. WHATSAPP CUSTOM MESSAGE BUILDER
+        function sendWhatsAppCustom() {
+            const recipient = document.getElementById('wa-recipient').value;
+            const topic = document.getElementById('wa-topic').value;
+            const userName = document.getElementById('wa-name').value.trim();
+
+            const greeting = userName ? `Hola, mi nombre es ${userName}. ` : "Hola, ";
+            let message = `${greeting}les escribo desde la web del Movimiento Juan XXIII (Parroquia Santuario San Martín de Porres). `;
+
+            if (topic === "retiro") {
+                message += "Deseo recibir información detallada para vivir mi primer Retiro Juan XXIII.";
+            } else if (topic === "jueves") {
+                message += "Quisiera confirmar mi asistencia para este jueves a la Santa Misa de las 7:00 p. m. y el compartir en el salón parroquial.";
+            } else {
+                message += "Soy retirista y deseo reincorporarme a las reuniones semanales de los jueves.";
+            }
+
+            window.open(`https://wa.me/${recipient}?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
+        }
+    </script>
+</body>
+</html>
